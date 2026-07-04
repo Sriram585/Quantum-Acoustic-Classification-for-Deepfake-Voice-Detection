@@ -1,0 +1,33 @@
+# Data
+deepfake_qml/data/
+
+# Model checkpoints
+deepfake_qml/saved_models/*.pth
+
+# Results
+deepfake_qml/results/*.png
+deepfake_qml/results/*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
